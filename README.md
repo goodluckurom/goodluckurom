@@ -1,4 +1,4 @@
-## Hi there 👋 I’m Urom Goodluck
+## Hi there 👋 I’m Goodluck Urom
 
 I am a **Full-Stack Software Developer** passionate about building **high-performance web, mobile, and desktop applications**. I specialize in **automation, scalable backend systems, and full-stack solutions** that solve real-world problems.
 
