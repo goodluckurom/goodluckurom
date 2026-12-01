@@ -87,7 +87,7 @@ I am a **Full-Stack Software Developer** passionate about building **high-perfor
 ---
 
 ### 📫 How to Reach Me
-[Email](mailto:urosoft.me@gmail.com) • [LinkedIn](https://www.linkedin.com/in/goodluck-urom-56928519a/) • [Portfolio](https://goodluck-noec.vercel.app/)
+[Email](mailto:urosoft.me@gmail.com) • [LinkedIn](https://www.linkedin.com/in/goodluck-urom-56928519a/) • [Portfolio](https://www.goodluckurom.cv)
 
 ---
 
